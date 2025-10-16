@@ -1,6 +1,5 @@
 package com.learning.StreamApiPrograms;
 
-
 import java.util.Arrays;
 import java.util.List;
 
@@ -17,10 +16,3 @@ public class IntermediateOperations {
                 .forEach(System.out::println);
     }
 }
-
-/*
- * output
- * 
- * MUMBAI
- * MYSORE
- */

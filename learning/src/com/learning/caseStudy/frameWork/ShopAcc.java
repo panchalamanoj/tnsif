@@ -26,7 +26,4 @@ public class ShopAcc {
 	public String toString() {
 		return "ShopAcc [accNo=" + accNo + ", accNm=" + accNm + ", charges=" + charges + "]";
 	}
-	
-	
-	
 }

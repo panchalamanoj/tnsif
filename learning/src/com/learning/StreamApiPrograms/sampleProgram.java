@@ -12,10 +12,3 @@ public class sampleProgram {
                .forEach(System.out::println);
     }
 }
-
-
-/*
- * output
- * 
- * 21 28 35 42
- */

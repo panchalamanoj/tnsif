@@ -1,4 +1,5 @@
 package com.learning.jbdcprograms;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
@@ -26,9 +27,4 @@ public class SelectDataExample {
         }
     }
 }
-
-
-//output
-//
-//1 | Sarah Lee | 26
 

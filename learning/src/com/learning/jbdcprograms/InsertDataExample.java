@@ -1,4 +1,5 @@
 package com.learning.jbdcprograms;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
@@ -16,7 +17,6 @@ public class InsertDataExample {
                     "('David Kim', 24), " +
                     "('Emma Wilson', 27), " +
                     "('Tom Jackson', 25)";
-       
 
             int rows = stmt.executeUpdate(sql);
 
@@ -27,8 +27,3 @@ public class InsertDataExample {
         }
     }
 }
-
-
-//output
-//
-//✅ 4 row(s) inserted successfully!

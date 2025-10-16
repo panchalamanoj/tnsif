@@ -1,4 +1,5 @@
 package com.learning.jbdcprograms;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 
@@ -16,11 +17,3 @@ public class jdbcSampleProgram {
         }
     }
 }
-
-
-/*
- output
- 
-  Working fine! 
-  ✅ Connected Successfully!
- */

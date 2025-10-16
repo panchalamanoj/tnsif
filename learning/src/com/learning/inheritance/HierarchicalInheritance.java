@@ -27,11 +27,3 @@ public class HierarchicalInheritance {
     }
 }
 
-
-//output 
-//
-//I can turn on.
-//I can code.
-//I can turn on.
-//I can draw.
-

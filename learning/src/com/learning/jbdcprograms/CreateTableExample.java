@@ -1,10 +1,8 @@
 package com.learning.jbdcprograms;
 
-
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
-
 
 public class CreateTableExample {
     public static void main(String[] args) {
@@ -27,6 +25,3 @@ public class CreateTableExample {
         }
     }
 }
-
-//output
-//✅ Table Created Successfully!

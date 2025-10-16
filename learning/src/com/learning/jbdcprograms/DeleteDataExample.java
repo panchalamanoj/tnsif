@@ -1,4 +1,5 @@
 package com.learning.jbdcprograms;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
@@ -21,8 +22,4 @@ public class DeleteDataExample {
         }
     }
 }
-
-//output
-//
-//✅ 1 row(s) deleted successfully!
 

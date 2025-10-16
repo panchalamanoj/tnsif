@@ -21,11 +21,3 @@ public class LinkedListExample {
         System.out.println("Last Element: " + list.getLast());
     }
 }
-
-
-//output
-//
-//LinkedList Elements: [Begin, X, Y, Z, Finish]
-//After removeFirst(): [X, Y, Z, Finish]
-//First Element: X
-//Last Element: Finish

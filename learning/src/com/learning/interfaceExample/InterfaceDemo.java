@@ -1,7 +1,7 @@
 package com.learning.interfaceExample;
 
 interface Shape {
-    void draw();  // abstract method
+    void draw();
     void calculateArea();
 }
 
@@ -21,9 +21,3 @@ public class InterfaceDemo {
         s.calculateArea();
     }
 }
-
-
-//output 
-//
-//Drawing Circle
-//Calculating Circle Area

@@ -1,4 +1,5 @@
 package com.learning.jbdcprograms;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
@@ -25,7 +26,6 @@ public class UpdateDataExample {
 
             System.out.println("✅ " + rows + " row(s) updated successfully!");
             
-            
             ResultSet rs1 = stmt.executeQuery("SELECT * FROM students");
             while (rs1.next()) {
                 int id = rs1.getInt("id");
@@ -39,10 +39,4 @@ public class UpdateDataExample {
         }
     }
 }
-
-
-//output
-//1 | Sarah Lee | 26
-//✅ 1 row(s) updated successfully!
-//1 | Sarah Lee | 28
 

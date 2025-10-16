@@ -12,13 +12,13 @@ class Dog extends Animal {
     String color = "Black";
 
     void printColor() {
-        System.out.println("Dog color: " + color);       // child variable
-        System.out.println("Animal color: " + super.color); // parent variable
+        System.out.println("Dog color: " + color);
+        System.out.println("Animal color: " + super.color);
     }
 
     void eat() {
         System.out.println("Dog is eating...");
-        super.eat(); // calls parent method
+        super.eat();
     }
 }
 
@@ -34,13 +34,13 @@ class Mango extends Fruit {
     String taste = "Very Sweet";
 
     void printTaste() {
-        System.out.println("Mango taste: " + taste);       // child variable
-        System.out.println("Fruit taste: " + super.taste); // parent variable
+        System.out.println("Mango taste: " + taste);
+        System.out.println("Fruit taste: " + super.taste);
     }
 
     void nutrition() {
         System.out.println("Mango has Vitamin C...");
-        super.nutrition(); // calls parent method
+        super.nutrition();
     }
 }
 
@@ -55,15 +55,3 @@ public class SuperKeywordDemo {
         m.nutrition();
     }
 }
-
-
-//output 
-//
-//Dog color: Black
-//Animal color: White
-//Dog is eating...
-//Animal is eating...
-//Mango taste: Very Sweet
-//Fruit taste: Sweet
-//Mango has Vitamin C...
-//Fruit has vitamins...

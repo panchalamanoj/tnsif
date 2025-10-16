@@ -9,9 +9,3 @@ public class LambdaExample3 {
         System.out.println("Division: " + divide.operate(100, 4));
     }
 }
-
-/*
- * output
- * 
- * Subtraction: 30 Division: 25
- */

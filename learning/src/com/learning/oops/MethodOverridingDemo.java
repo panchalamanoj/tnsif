@@ -37,12 +37,3 @@ public class MethodOverridingDemo {
         v2.fuel();
     }
 }
-
-
-/*
- * output
- * 
- * Vehicle is moving... Vehicle uses standard fuel. Electric car is moving silently.
- * Electric car uses battery power. Electric car is moving silently.
- * Electric car uses battery power.
- */

@@ -14,21 +14,11 @@ public class PriorityQueueExample {
         System.out.println("PriorityQueue Elements: " + pq);
         System.out.println("Peek (smallest element): " + pq.peek());
 
-        pq.poll(); // removes head (smallest)
+        pq.poll();
         System.out.println("After Poll: " + pq);
 
-        // Descending order queue
         PriorityQueue<Integer> maxPQ = new PriorityQueue<>(Collections.reverseOrder());
         maxPQ.addAll(Arrays.asList(15, 25, 8, 20));
         System.out.println("Max PriorityQueue: " + maxPQ);
     }
 }
-
-
-
-//output
-//
-//PriorityQueue Elements: [15, 25, 60, 45]
-//Peek (smallest element): 15
-//After Poll: [25, 45, 60]
-//Max PriorityQueue: [25, 20, 8, 15]

@@ -3,19 +3,16 @@ package com.learning.ExceptionPrograms;
 public class NestedTryCatch {
     public static void main(String[] args) {
         try {
-            // Outer try block
             int arr[] = {5, 10, 15};
 
             try {
-                // Inner try block
-                int result = arr[1] / 0;  // ArithmeticException
+                int result = arr[1] / 0;
                 System.out.println("Result: " + result);
             } catch (ArithmeticException e) {
                 System.out.println("⚠ Inner Catch: Division by zero not allowed.");
             }
 
-            // Accessing invalid array index
-            System.out.println(arr[8]);  // ArrayIndexOutOfBoundsException
+            System.out.println(arr[8]);
 
         } catch (ArrayIndexOutOfBoundsException e) {
             System.out.println("⚠ Outer Catch: Invalid array index.");
@@ -24,9 +21,3 @@ public class NestedTryCatch {
         System.out.println("✅ Program continues...");
     }
 }
-
-//output
-//
-//⚠ Inner Catch: Division by zero not allowed.
-//⚠ Outer Catch: Invalid array index.
-//✅ Program continues...

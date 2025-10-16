@@ -10,7 +10,6 @@ public class GSShopFactory implements ShopFactory{
 		return pri;
 	}
 
-
 	public NormalAcc getNewNormalAcc(int accNo,String accNm,float charges,float deliveryCharge) {
 		NormalAcc normal = new NormalAcc(accNo,accNm,charges,deliveryCharge);
 		return normal;

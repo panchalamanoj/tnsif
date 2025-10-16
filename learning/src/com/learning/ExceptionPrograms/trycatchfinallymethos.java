@@ -1,10 +1,8 @@
 package com.learning.ExceptionPrograms;
 
-
 public class trycatchfinallymethos {
     public static void main(String[] args) {
         try {
-            // Example: Division by zero (will throw ArithmeticException)
             int a = 64;
             int b = 0;
             int result = a / b;
@@ -21,7 +19,3 @@ public class trycatchfinallymethos {
         }
     }
 }
-
-//output
-//Error: Cannot divide by zero!
-//Execution finished (finally block).

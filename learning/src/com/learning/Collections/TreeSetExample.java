@@ -9,7 +9,7 @@ public class TreeSetExample {
         set.add(75);
         set.add(25);
         set.add(50);
-        set.add(25); // duplicate ignored
+        set.add(25);
 
         System.out.println("TreeSet (Sorted Order): " + set);
         System.out.println("First: " + set.first());
@@ -17,12 +17,3 @@ public class TreeSetExample {
         System.out.println("Higher(40): " + set.higher(40));
     }
 }
-
-//
-//output
-//
-//
-//TreeSet (Sorted Order): [25, 50, 75]
-//First: 25
-//Last: 75
-//Higher(40): 50

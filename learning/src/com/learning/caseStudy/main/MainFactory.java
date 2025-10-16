@@ -14,11 +14,3 @@ public class MainFactory {
 	}
 
 }
-
-
-/*
- * output
- * 
- * Hey Rahul your accno is : 2001 your charges are: 1250.0 Hey Priya your accno
- * is : 2002 and charges are : 450.0 and the delivery charges are : 75.0
- */

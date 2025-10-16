@@ -17,9 +17,3 @@ public class LinkedHashSetExample {
         System.out.println("After Removal: " + set);
     }
 }
-
-
-//output
-//
-//LinkedHashSet (Insertion Order): [First, Second, Third]
-//After Removal: [First, Third]

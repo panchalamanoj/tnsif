@@ -24,9 +24,3 @@ public class StaticKeywordDemo {
         e2.display();
     }
 }
-
-
-//output
-//
-//201 Amit TechCorp
-//202 Priya TechCorp

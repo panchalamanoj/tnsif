@@ -17,9 +17,3 @@ public class HashSetExample {
         System.out.println("After Removal: " + set);
     }
 }
-
-
-//output
-//
-//HashSet Elements: [Lion, Elephant, Tiger]
-//After Removal: [Lion, Elephant]

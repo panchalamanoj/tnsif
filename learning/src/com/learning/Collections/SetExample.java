@@ -9,13 +9,8 @@ public class SetExample {
         languages.add("Java");
         languages.add("Python");
         languages.add("C++");
-        languages.add("Java"); // duplicate ignored
+        languages.add("Java");
 
         System.out.println("Set Elements: " + languages);
     }
 }
-
-//
-//output
-//
-//Set Elements: [Java, C++, Python]

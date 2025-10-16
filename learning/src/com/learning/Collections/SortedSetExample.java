@@ -15,10 +15,3 @@ public class SortedSetExample {
         System.out.println("Last: " + cities.last());
     }
 }
-
-
-//output
-//
-//SortedSet (ascending order): [London, Paris, Tokyo]
-//First: London
-//Last: Tokyo

@@ -11,12 +11,10 @@ public class ArmstrongNUmber {
         }
     }
 
-    // Method to check Armstrong number
     public static boolean isArmstrong(int num) {
         int original = num;
         int sum = 0;
 
-        // count digits
         int digits = String.valueOf(num).length();
 
         int temp = num;
@@ -29,8 +27,3 @@ public class ArmstrongNUmber {
         return sum == original;
     }
 }
-
-//output
-//
-//Armstrong numbers between 1 and 500 are:
-//1 2 3 4 5 6 7 8 9 153 370 371 407

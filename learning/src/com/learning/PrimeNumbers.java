@@ -11,7 +11,6 @@ public class PrimeNumbers {
         }
     }
 
-    // method to check prime
     public static boolean isPrime(int n) {
         if (n < 2) return false;
         for (int i = 2; i <= Math.sqrt(n); i++) {
@@ -22,8 +21,3 @@ public class PrimeNumbers {
         return true;
     }
 }
-
-//output
-//
-//Prime numbers from 1 to 50 are:
-//2 3 5 7 11 13 17 19 23 29 31 37 41 43 47

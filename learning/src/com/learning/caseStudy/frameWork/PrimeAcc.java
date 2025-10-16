@@ -1,7 +1,5 @@
 package com.learning.caseStudy.frameWork;
 
-
-
 public class PrimeAcc extends ShopAcc{
 	
 	public boolean isPrime;

@@ -17,11 +17,3 @@ public class StackExample {
         System.out.println("After Pop: " + stack);
     }
 }
-
-
-//output
-//
-//Stack Elements: [Java, Python, JavaScript]
-//Top Element (peek): JavaScript
-//Popped Element: JavaScript
-//After Pop: [Java, Python]

@@ -1,4 +1,5 @@
 package com.learning.oops;
+
 class LibraryAccount {
     private String memberId;
     private String memberName;
@@ -58,10 +59,3 @@ public class EncapsulationDemo  {
         System.out.println("Books Issued: " + account.getBooksIssued());
     }
 }
-
-/*
- * output
- * 
- * Book issued. Total books: 1 Book issued. Total books: 2 Book returned. Total books: 1
- * Member ID: LIB789 Member Name: Sarah Books Issued: 1
- */

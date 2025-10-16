@@ -18,7 +18,6 @@ public class Palindrome {
         sc.close();
     }
 
-    // Method to check palindrome
     public static boolean isPalindrome(int num) {
         int original = num;
         int reversed = 0;
@@ -32,15 +31,4 @@ public class Palindrome {
         return original == reversed;
     }
 }
-
-//sample output
-//
-//Enter a number: 454
-//454 is a Palindrome
-//
-//Enter a number: 7
-//7 is a Palindrome
-//
-//Enter a number: 54321
-//54321 is NOT a Palindrome
 

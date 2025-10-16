@@ -1,6 +1,5 @@
 package com.learning.inheritance;
 
-
 class Vehicle1 {
     void start() {
         System.out.println("I can start.");
@@ -27,13 +26,5 @@ public class MultilevelInheritance {
         sc.turboBoost();  
     }
 }
-
-
-
-//output 
-//
-//I can start.
-//I can drive.
-//I am a sports car, I have turbo boost.
 
 

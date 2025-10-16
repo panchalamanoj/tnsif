@@ -1,7 +1,5 @@
 package com.learning.caseStudy.frameWork;
 
-
-
 public class NormalAcc extends ShopAcc{
 
 	public float deliveryCharge;

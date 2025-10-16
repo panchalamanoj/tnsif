@@ -1,6 +1,5 @@
 package com.learning.oops;
 
-
 class MathOperations {
     int multiply(int a, int b) {
         return a * b;
@@ -17,10 +16,3 @@ public class MethodOverloading {
         System.out.println(math.multiply(4.5, 3.2));  
     }
 }
-
-
-
-//output 
-//
-//96
-//14.4

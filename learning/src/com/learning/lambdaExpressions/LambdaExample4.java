@@ -8,9 +8,3 @@ public class LambdaExample4 {
         System.out.println("Square of 9: " + square.calculate(9));
     }
 }
-
-/*
- * output
- * 
- * Square of 9: 81
- */

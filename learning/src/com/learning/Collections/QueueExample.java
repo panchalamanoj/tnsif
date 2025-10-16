@@ -14,13 +14,5 @@ public class QueueExample {
         System.out.println("Removed: " + queue.poll());
         System.out.println("After poll(): " + queue);
         System.out.println("Peek: " + queue.peek());
-        
     }
 }
-
-
-//output
-//Queue: [Order1, Order2, Order3]
-//Removed: Order1
-//After poll(): [Order2, Order3]
-//Peek: Order2

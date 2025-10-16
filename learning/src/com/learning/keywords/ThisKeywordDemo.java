@@ -5,7 +5,7 @@ class Product {
     String productName;
 
     Product(int productId, String productName) {
-        this.productId = productId;       // "this" refers to current object
+        this.productId = productId;
         this.productName = productName;
     }
 
@@ -23,9 +23,3 @@ public class ThisKeywordDemo {
         p2.display();
     }
 }
-
-
-//output 
-//
-//501 Laptop
-//502 Mouse

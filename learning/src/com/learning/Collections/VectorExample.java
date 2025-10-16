@@ -1,4 +1,5 @@
 package com.learning.Collections;
+
 import java.util.*;
 
 public class VectorExample {
@@ -8,7 +9,7 @@ public class VectorExample {
         vector.add(50);
         vector.add(100);
         vector.add(150);
-        vector.add(100); // duplicates allowed
+        vector.add(100);
 
         System.out.println("Vector Elements: " + vector);
 
@@ -19,10 +20,3 @@ public class VectorExample {
         System.out.println("Capacity: " + vector.capacity());
     }
 }
-
-//output
-//
-//Vector Elements: [50, 100, 150, 100]
-//After Removing index 1: [50, 150, 100]
-//Element at index 1: 150
-//Capacity: 10

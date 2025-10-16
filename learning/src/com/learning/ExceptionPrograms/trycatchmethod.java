@@ -3,7 +3,6 @@ package com.learning.ExceptionPrograms;
 public class trycatchmethod {
     public static void main(String[] args) {
         try {
-            // Example: Division by zero (will throw ArithmeticException)
             int a = 80;
             int b = 0;
             int result = a / b;
@@ -15,11 +14,5 @@ public class trycatchmethod {
         catch (Exception e) {
             System.out.println("An unexpected error occurred: " + e);
         }
-        
     }
 }
-
-
-//output 
-//
-//Error: Cannot divide by zero!
